@@ -2,6 +2,12 @@
 
 One-command installer for Claude Code CLI and all its dependencies on Windows 10/11.
 
+> **On Ubuntu / Linux** (including ARM64 machines like the HP ZGX Fury and ZGX Nano)? Use the **[Linux setup](linux/README.md)** instead:
+>
+> ```bash
+> curl -fsSL https://raw.githubusercontent.com/IAMASIN7/cc-setup-CG/main/linux/install.sh | bash
+> ```
+
 ## Quick Start (Recommended)
 
 1. Open **PowerShell as Administrator** (right-click > "Run as administrator")
